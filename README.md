@@ -1,0 +1,2 @@
+# Distributed-Predictive-Pipeline-for-Urban-Transportation-Scaling
+This project implements an end-to-end distributed machine learning pipeline using PySpark to predict high-fare occurrences in large-scale urban transportation data (NYC Taxi dataset). The primary goal was to build a scalable architecture capable of processing millions of records while optimizing accuracy through automated hyperparameter tuning.
